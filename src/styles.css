@@ -43,3 +43,80 @@
 .portfolio-note p{font-size:12px;line-height:1.7;color:#9eb2c8;margin-bottom:0}
 @media(max-width:900px){.portfolio-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.nav-service-wrap{display:block;height:auto}.nav-service-wrap>a{display:block}.nav-services-menu{display:grid;position:static;width:100%;border:0;border-radius:0;box-shadow:none;background:transparent;padding:0 0 8px 12px}.nav-services-menu a{padding:9px!important;font-size:12px!important}.portfolio-grid{grid-template-columns:1fr}.portfolio-visual{height:190px}}
+
+/* Refined Altze mega menu: wide, grouped and editorial */
+.header{z-index:100}
+.nav-service-wrap{display:flex;align-items:center;position:relative;height:100%;gap:2px}
+.nav-service-label{padding-right:3px}
+.nav-service-trigger{display:inline-flex;align-items:center;justify-content:center;width:20px;height:30px;border:0;background:transparent;color:#9bb6d1;cursor:pointer;border-radius:6px}
+.nav-service-trigger svg{transition:transform .2s}
+.nav-service-wrap.menu-open .nav-service-trigger svg{transform:rotate(180deg)}
+.nav-services-menu{display:none;position:absolute;top:calc(100% + 0px);left:-190px;width:min(980px,calc(100vw - 36px));padding:0;grid-template-columns:minmax(0,1fr) 265px;gap:0;border:1px solid #29415d;border-radius:20px;background:#0a192a;box-shadow:0 28px 90px #0009;overflow:hidden;z-index:120}
+.nav-service-wrap.menu-open .nav-services-menu{display:grid}
+.nav-service-wrap:hover .nav-services-menu,.nav-service-wrap:focus-within .nav-services-menu{display:grid}
+.mega-menu-main{display:grid;grid-template-columns:1fr 1fr;padding:24px 22px 22px;gap:24px}
+.mega-menu-group{min-width:0}
+.mega-menu-heading{display:block;font-size:9px;font-weight:800;letter-spacing:1.8px;color:#8bb8e3}
+.mega-menu-group>p{font-size:11px;color:#7892ad;margin:7px 0 13px}
+.mega-service-item{display:flex;align-items:center;gap:11px;padding:10px 9px;margin:0 -9px;border-radius:10px;text-decoration:none!important;transition:background .18s,transform .18s}
+.mega-service-item:hover{background:#122a42;transform:translateX(2px)}
+.mega-service-icon{width:33px;height:33px;display:grid;place-items:center;flex-shrink:0;border-radius:10px;background:var(--mega-soft,#17365a);color:var(--mega-accent,#83bdff)}
+.mega-service-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.mega-service-copy b{font-size:11px;color:#e7f0fa;font-weight:700}
+.mega-service-copy small{font-size:9px;line-height:1.45;color:#8da5bd;display:block;max-width:205px}
+.mega-service-arrow{color:#56728f;margin-left:auto;flex-shrink:0}
+.mega-service-item:hover .mega-service-arrow{color:var(--mega-accent,#83bdff)}
+.mega-menu-feature{position:relative;padding:27px 24px 20px;background:radial-gradient(circle at 85% 20%,#2673e833,transparent 40%),linear-gradient(155deg,#112b46,#0c2035);border-left:1px solid #263e59;display:flex;flex-direction:column;min-height:100%}
+.mega-feature-kicker{font-size:9px;letter-spacing:1.7px;color:#7cb9f0;font-weight:800}
+.mega-feature-mark{font-size:56px;line-height:1;font-weight:800;letter-spacing:-5px;color:#f3f8ff;margin:26px 0 18px}
+.mega-feature-mark span{color:#6cbcff}
+.mega-menu-feature h3{font:700 22px/1.2 Manrope;color:#edf5ff;margin:0 0 12px;letter-spacing:-.7px}
+.mega-menu-feature h3 em{font-style:normal;color:#7cbcff}
+.mega-menu-feature>p{font-size:11px;line-height:1.7;color:#9bb2c9;margin:0 0 17px}
+.mega-feature-link{display:flex;align-items:center;gap:8px;color:#9bcaff!important;font-size:10px;font-weight:800}
+.mega-feature-bottom{margin-top:auto;padding-top:20px;border-top:1px solid #29415d}
+.mega-feature-bottom a{display:flex;align-items:center;gap:6px;color:#b8ccdf!important;font-size:10px}
+.tone-ecommerce{--mega-accent:#79baff;--mega-soft:#193d69}
+.tone-marketplaces{--mega-accent:#62d0c9;--mega-soft:#164344}
+.tone-marketing-digital{--mega-accent:#b5a8ff;--mega-soft:#302b59}
+.tone-publicidad-performance{--mega-accent:#f0b47c;--mega-soft:#4a3325}
+.tone-operaciones-automatizacion{--mega-accent:#7dd9ae;--mega-soft:#174535}
+.tone-consultoria-estrategia{--mega-accent:#8bc9ed;--mega-soft:#1d3c52}
+.tone-branding-materiales{--mega-accent:#e8a6c3;--mega-soft:#492b3b}
+.tone-ia-tecnologia{--mega-accent:#7ed4e8;--mega-soft:#1b4053}
+/* Service detail pages: distinct accent systems, consistent Altze foundation */
+.service-detail-page{position:relative;isolation:isolate;padding-top:12px}
+.service-detail-page:before{content:"";position:absolute;z-index:-1;top:65px;left:-8%;width:76%;height:470px;pointer-events:none;background:radial-gradient(ellipse at 28% 15%,var(--service-glow,#2673e822),transparent 66%);opacity:.9}
+.service-detail-page .back-link{color:var(--service-accent,#82bdff);margin-bottom:22px}
+.service-detail-page .detail-hero{position:relative;padding:35px 38px 32px;margin-bottom:30px;border:1px solid var(--service-border,#29415d);border-radius:24px;background:linear-gradient(125deg,var(--service-surface,#10243c),#0b1b2e 72%);overflow:hidden}
+.service-detail-page .detail-hero-accent{position:absolute;right:-55px;top:-80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,var(--service-glow,#2673e822),transparent 70%);pointer-events:none}
+.service-detail-label{position:absolute;top:25px;right:29px;font-size:9px;letter-spacing:1.7px;color:var(--service-accent,#82bdff);opacity:.75;font-weight:800}
+.service-detail-page .card-icon{width:58px;height:58px;display:grid;place-items:center;margin:0 0 23px;border:1px solid var(--service-border,#29415d);border-radius:17px;background:var(--service-icon-bg,#193d69);color:var(--service-accent,#79baff);box-shadow:0 10px 35px var(--service-glow,#2673e822)}
+.service-detail-page .page-intro{position:relative;z-index:1;margin:0;max-width:760px}
+.service-detail-page .page-intro .eyebrow{color:var(--service-accent,#82bdff)}
+.service-detail-page .page-intro h1 em{color:var(--service-accent,#82bdff)}
+.service-detail-page .page-intro p{max-width:670px}
+.service-detail-page .detail-intro{padding:15px 0 34px;border-top:0}
+.service-detail-page .detail-intro p{font-size:17px;max-width:850px;color:#c5d4e4}
+.service-detail-page .detail-grid{gap:17px}
+.service-detail-page .detail-grid article{position:relative;overflow:hidden;min-height:205px;padding:30px;border-color:var(--service-border,#29415d);background:linear-gradient(145deg,var(--service-card,#10243c),#0b1b2e 85%);transition:transform .22s,border-color .22s}
+.service-detail-page .detail-grid article:after{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--service-accent,#82bdff);opacity:.75}
+.service-detail-page .detail-grid article:hover{transform:translateY(-3px);border-color:var(--service-accent,#82bdff)}
+.service-detail-page .detail-grid article>span{color:var(--service-accent,#82bdff);font-weight:800}
+.service-detail-page .detail-grid h2{font-size:20px;letter-spacing:-.3px}
+.service-detail-page .need-panel{border-color:var(--service-border,#345475);background:radial-gradient(circle at 92% 12%,var(--service-glow,#2673e822),transparent 43%),linear-gradient(125deg,var(--service-surface,#10243b),#0b1b2e)}
+.service-detail-page .need-panel .eyebrow{color:var(--service-accent,#82bdff)}
+.service-detail-page .need-panel .btn{background:var(--service-accent,#2673e8);color:#071426}
+.service-detail-page .detail-next a:hover{border-color:var(--service-accent,#82bdff);color:var(--service-accent,#82bdff)}
+.service-detail-page .detail-next>.eyebrow{color:var(--service-accent,#82bdff)}
+.service-theme-ecommerce{--service-accent:#79baff;--service-glow:#2673e844;--service-surface:#102846;--service-card:#10243c;--service-border:#31557a;--service-icon-bg:#193d69}
+.service-theme-marketplaces{--service-accent:#62d0c9;--service-glow:#21a6a644;--service-surface:#103139;--service-card:#102a34;--service-border:#28605f;--service-icon-bg:#164344}
+.service-theme-marketing-digital{--service-accent:#b5a8ff;--service-glow:#8b78e644;--service-surface:#242344;--service-card:#1b1d37;--service-border:#4a457b;--service-icon-bg:#302b59}
+.service-theme-publicidad-performance{--service-accent:#f0b47c;--service-glow:#d58a4a44;--service-surface:#39291f;--service-card:#251e1a;--service-border:#6b4a30;--service-icon-bg:#4a3325}
+.service-theme-operaciones-automatizacion{--service-accent:#7dd9ae;--service-glow:#2ba77b44;--service-surface:#12342b;--service-card:#102820;--service-border:#2e6650;--service-icon-bg:#174535}
+.service-theme-consultoria-estrategia{--service-accent:#8bc9ed;--service-glow:#4d9bd844;--service-surface:#173247;--service-card:#12283a;--service-border:#315d78;--service-icon-bg:#1d3c52}
+.service-theme-branding-materiales{--service-accent:#e8a6c3;--service-glow:#d47d9b44;--service-surface:#3a2332;--service-card:#281b26;--service-border:#70435b;--service-icon-bg:#492b3b}
+.service-theme-ia-tecnologia{--service-accent:#7ed4e8;--service-glow:#66b6d544;--service-surface:#153442;--service-card:#102832;--service-border:#306174;--service-icon-bg:#1b4053}
+@media(max-width:1050px){.nav-services-menu{left:-155px;width:min(850px,calc(100vw - 30px));grid-template-columns:minmax(0,1fr) 230px}.mega-menu-main{gap:14px;padding:20px 16px}.mega-service-copy small{max-width:155px}}
+@media(max-width:800px){.nav-service-wrap{height:auto}.nav-service-trigger{width:30px}.nav-services-menu{left:0;top:100%;width:100%;position:relative;grid-template-columns:1fr;border-radius:12px;margin:8px 0 12px;box-shadow:none}.mega-menu-main{grid-template-columns:1fr;padding:14px}.mega-menu-feature{display:none}.mega-menu-group+.mega-menu-group{padding-top:12px;border-top:1px solid #243d58}.mega-menu-group>p{margin-bottom:8px}.mega-service-item{padding:8px 7px}.mega-service-copy small{max-width:none}.nav-service-wrap:hover .nav-services-menu{display:none}.nav-service-wrap.menu-open .nav-services-menu{display:grid}}
+@media(max-width:650px){.service-detail-page .detail-hero{padding:27px 22px 25px;border-radius:18px}.service-detail-label{top:20px;right:18px;font-size:7px;letter-spacing:1px}.service-detail-page .card-icon{width:50px;height:50px;border-radius:14px}.service-detail-page .detail-intro p{font-size:15px}.service-detail-page .detail-grid article{padding:24px 23px}.service-detail-page .detail-grid article:after{width:2px}}
