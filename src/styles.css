@@ -204,3 +204,26 @@ body{background:#fff;color:#17283b}
 .nav-links .nav-service-wrap{display:flex;flex-wrap:wrap;align-items:center}.nav-links .nav-service-wrap .nav-services-menu{flex:0 0 100%;margin:0 0 10px}
 .nav-links .mega-service-item{padding:9px 7px;border-bottom:1px solid #f0f3f7}.nav-links .mega-service-copy b{font-size:12px}.nav-links .mega-service-copy small{font-size:10px}
 .nav-links .mega-menu-group>p{font-size:10px}.service-visual-story{padding:20px;border-radius:17px;margin-top:22px}.service-visual-copy h2{font-size:29px}.service-video-slot{min-height:190px}.service-media-gallery{grid-template-columns:1fr;gap:13px}.service-image-slot{min-height:190px}}
+
+/* Finish the white treatment across forms, labs, about and mobile navigation */
+.header{background:#fff;border-bottom:0;box-shadow:none;padding:8px 0}
+.nav{height:72px;margin-top:0;padding:0 18px;border:1px solid #edf0f4;border-radius:18px;background:#fff;box-shadow:0 8px 28px #1a2b4008}
+.notice{background:#f3f8ff;border-color:#d8e6f6;color:#1d3045}.notice p{color:#65788d}.notice>svg{color:#2673e8}
+.labs-features article{background:#fff;border-color:#e3eaf1;box-shadow:0 8px 25px #10243c08}.labs-features h3{color:#1b2d42}.labs-features p{color:#64758a}.labs-features article>span{color:#2673e8}.labs-features small{color:#238f88}
+.about-content{border-color:#e5ebf2}.about-content h2{color:#1b2d42}.about-content p{color:#64758a}
+.values-grid>div{background:#fff;border-color:#e3eaf1;box-shadow:0 8px 24px #152b4208}.values-grid h3{color:#1b2d42}.values-grid p{color:#64758a}.values-grid svg{color:#2673e8}
+.waitlist input,.contact-form input,.contact-form textarea,.contact-form select{background:#fff;border-color:#dfe6ef;color:#1b2d42}
+.waitlist input::placeholder,.contact-form input::placeholder,.contact-form textarea::placeholder{color:#98a5b5}
+.waitlist input:focus,.contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{border-color:#8db9f0;box-shadow:0 0 0 3px #2673e812}
+.waitlist small{color:#718297}.contact-form{background:#fff;border-color:#e1e8f0;box-shadow:0 10px 32px #10243c08}
+.contact-form label{color:#52657b}.contact-form small,.contact-aside small{color:#7c8da0}
+.contact-aside>div{background:#fff;border-color:#e1e8f0;box-shadow:0 8px 24px #152b4208}.contact-aside h3{color:#1b2d42}.contact-aside p,.contact-aside a:not(.text-link){color:#64758a}.contact-aside svg{color:#2673e8}
+.back-link{color:#2673e8}.card-more{color:#2673e8}.service-card-link:hover{color:#1b2d42}
+@media(max-width:650px){
+ .header{padding:7px 0}
+ .nav{height:60px;padding:0 12px;border-radius:15px}
+ .nav-links{top:67px;left:17px;right:17px;padding:12px 16px 18px;border:1px solid #e6ebf2;border-radius:16px;background:#fff;box-shadow:0 18px 40px #1b2b3f18}
+ .nav-links a{color:#45556a;border-bottom-color:#edf1f5}
+ .nav-links a:hover,.nav-links a.active{color:#1b2b3f}
+ .nav-service-wrap .nav-services-menu{background:#fff;border-color:#e9edf3}
+}
