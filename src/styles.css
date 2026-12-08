@@ -279,3 +279,5 @@ h1,h2,h3,.page-intro h1,.hero h1,.section-heading h2,.split h2,.labs-banner h2,.
 .marketplace-related{margin:40px 0}.marketplace-related>div{display:flex;flex-wrap:wrap;gap:10px;margin-top:15px}.marketplace-related a{display:flex;align-items:center;gap:10px;padding:12px 15px;border:1px solid #e1e8f0;border-radius:12px;color:#455970;font-size:12px}.marketplace-related a:hover{color:#2673e8;border-color:#bdd5f3}
 @media(max-width:950px){.marketplace-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.marketplace-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.market-rail-item{min-width:140px;padding:0 18px}.market-rail{margin:23px 0 30px}.marketplace-grid,.marketplace-detail-grid{grid-template-columns:1fr}.marketplace-card{min-height:210px;padding:20px}.marketplace-approach{padding:27px;margin:45px 0}.marketplace-detail-hero{padding:30px 24px;border-radius:18px;margin:15px 0 35px}.marketplace-detail-hero p{font-size:14px}.marketplace-detail-cta{padding:25px}}
+
+.brand-mark img{display:block;width:29px;height:29px;object-fit:contain}
