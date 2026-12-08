@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 680" role="img" aria-labelledby="title desc">
+<title id="title">Altze Digital Commerce Ecosystem</title><desc id="desc">A clean white and blue abstract dashboard illustration connecting ecommerce, marketplaces, marketing analytics and automation.</desc>
+<defs>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#69B8FF"/><stop offset=".55" stop-color="#2673E8"/><stop offset="1" stop-color="#174CA5"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5ED8D0"/><stop offset="1" stop-color="#168F8B"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#16365C" flood-opacity=".12"/></filter>
+</defs>
+<circle cx="425" cy="330" r="255" fill="#F5F9FF"/><circle cx="425" cy="330" r="210" fill="none" stroke="#DCEBFF" stroke-width="2" stroke-dasharray="5 12"/>
+<g stroke="#A8C8F2" stroke-width="2.5" fill="none"><path d="M420 330L210 180"/><path d="M420 330L655 180"/><path d="M420 330L200 510"/><path d="M420 330L650 510"/></g>
+<g filter="url(#shadow)">
+ <rect x="270" y="220" width="300" height="220" rx="22" fill="#fff" stroke="#DCE7F5"/>
+ <rect x="270" y="220" width="300" height="42" rx="22" fill="#F3F7FC"/><path d="M270 250h300" stroke="#E4ECF6"/>
+ <circle cx="292" cy="241" r="4" fill="#2673E8"/><circle cx="306" cy="241" r="4" fill="#B7C8DD"/><circle cx="320" cy="241" r="4" fill="#B7C8DD"/>
+ <rect x="292" y="282" width="112" height="12" rx="6" fill="#D8E7FA"/><rect x="292" y="303" width="74" height="7" rx="3.5" fill="#E8EEF6"/>
+ <rect x="292" y="330" width="112" height="78" rx="12" fill="#EFF6FF"/><path d="M310 389l22-24 18 12 26-33" fill="none" stroke="#2673E8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="420" y="282" width="128" height="126" rx="12" fill="#F8FBFF" stroke="#E8EEF6"/><rect x="436" y="298" width="74" height="8" rx="4" fill="#CBDDF3"/><rect x="436" y="316" width="96" height="6" rx="3" fill="#E3EBF5"/>
+ <rect x="436" y="341" width="18" height="48" rx="5" fill="#9CC7F7"/><rect x="462" y="355" width="18" height="34" rx="5" fill="#69B8FF"/><rect x="488" y="331" width="18" height="58" rx="5" fill="url(#blue)"/>
+</g>
+<g filter="url(#shadow)">
+ <rect x="85" y="112" width="190" height="112" rx="20" fill="#fff" stroke="#DCE7F5"/><rect x="103" y="132" width="42" height="42" rx="13" fill="#E7F0FF"/><path d="M114 143h20v20h-20z" fill="none" stroke="#2673E8" stroke-width="2.5"/><rect x="158" y="139" width="90" height="8" rx="4" fill="#C9DDF6"/><rect x="158" y="157" width="65" height="6" rx="3" fill="#E3EBF5"/><text x="103" y="198" font-family="DM Sans,Arial" font-size="12" font-weight="700" fill="#344B68">ECOMMERCE</text>
+ <rect x="560" y="105" width="190" height="112" rx="20" fill="#fff" stroke="#DCE7F5"/><rect x="578" y="125" width="42" height="42" rx="13" fill="#E2F6F3"/><path d="M588 137h22l-2 19h-18zM592 132a7 7 0 0 1 14 0" fill="none" stroke="#168F8B" stroke-width="2.5"/><rect x="633" y="132" width="90" height="8" rx="4" fill="#CDEAE6"/><rect x="633" y="150" width="65" height="6" rx="3" fill="#E3EBF5"/><text x="578" y="191" font-family="DM Sans,Arial" font-size="12" font-weight="700" fill="#344B68">MARKETPLACES</text>
+ <rect x="80" y="468" width="195" height="112" rx="20" fill="#fff" stroke="#DCE7F5"/><rect x="98" y="488" width="42" height="42" rx="13" fill="#EEE9FF"/><path d="M107 519v-14m9 14v-24m9 24v-19" stroke="#7763CE" stroke-width="3" stroke-linecap="round"/><rect x="153" y="495" width="96" height="8" rx="4" fill="#DDD7F8"/><rect x="153" y="513" width="66" height="6" rx="3" fill="#E3EBF5"/><text x="98" y="554" font-family="DM Sans,Arial" font-size="12" font-weight="700" fill="#344B68">MARKETING + DATA</text>
+ <rect x="555" y="465" width="195" height="112" rx="20" fill="#fff" stroke="#DCE7F5"/><rect x="573" y="485" width="42" height="42" rx="13" fill="#E2F6EA"/><path d="M585 495l-6 10 8 8 10-6m-7-13l7-3 5 6-3 7" fill="none" stroke="#23875C" stroke-width="2.5" stroke-linecap="round"/><rect x="628" y="492" width="96" height="8" rx="4" fill="#D4EBDD"/><rect x="628" y="510" width="66" height="6" rx="3" fill="#E3EBF5"/><text x="573" y="551" font-family="DM Sans,Arial" font-size="12" font-weight="700" fill="#344B68">AUTOMATIZACIÓN</text>
+</g>
+<circle cx="420" cy="330" r="58" fill="url(#blue)" filter="url(#shadow)"/><path d="M395 358l25-52 25 52h-13l-12-25-12 25z" fill="#fff"/><circle cx="420" cy="330" r="76" fill="none" stroke="#2673E8" stroke-opacity=".13" stroke-width="2"/>
+<g fill="#2673E8"><circle cx="210" cy="180" r="5"/><circle cx="655" cy="180" r="5"/><circle cx="200" cy="510" r="5"/><circle cx="650" cy="510" r="5"/></g>
+</svg>
