@@ -281,3 +281,25 @@ h1,h2,h3,.page-intro h1,.hero h1,.section-heading h2,.split h2,.labs-banner h2,.
 @media(max-width:600px){.market-rail-item{min-width:140px;padding:0 18px}.market-rail{margin:23px 0 30px}.marketplace-grid,.marketplace-detail-grid{grid-template-columns:1fr}.marketplace-card{min-height:210px;padding:20px}.marketplace-approach{padding:27px;margin:45px 0}.marketplace-detail-hero{padding:30px 24px;border-radius:18px;margin:15px 0 35px}.marketplace-detail-hero p{font-size:14px}.marketplace-detail-cta{padding:25px}}
 
 .brand-mark img{display:block;width:29px;height:29px;object-fit:contain}
+
+
+/* Updated tech identity: white logo tile with subtle dimensional shadow */
+.brand-mark,.brand-mark-white{background:#fff!important;border:1px solid #edf2f8;border-radius:12px;box-shadow:0 5px 15px #10243c12,0 1px 3px #10243c0b;overflow:hidden}
+.brand-mark img{width:31px;height:31px;filter:drop-shadow(0 2px 3px #124bd322)}
+/* Consistent service menu typography; color accents stay on icon and hover */
+.mega-service-copy b{color:#1b2d42!important}.mega-service-copy small{color:#78879a!important}
+.mega-service-item:hover .mega-service-copy b,.mega-service-item.service-active .mega-service-copy b{color:var(--mega-accent,#2673e8)!important}
+.mega-service-icon{color:var(--mega-accent,#2673e8);background:var(--mega-soft-light,#eef5ff)}
+/* Portfolio filters */
+.portfolio-filters{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0 30px}
+.portfolio-filter{border:1px solid #dfe7f0;background:#fff;color:#596b80;padding:10px 16px;border-radius:999px;font-size:12px;font-weight:650;cursor:pointer;transition:.2s}
+.portfolio-filter:hover,.portfolio-filter.active{background:#eaf3ff;border-color:#a9c9f1;color:#236bd0}
+.portfolio-empty{grid-column:1/-1;padding:32px;border:1px dashed #dce5ef;border-radius:16px;color:#64758a;text-align:center}
+.plans-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:35px 0 60px}
+.plans-overview-card{display:flex;flex-direction:column;padding:25px;border:1px solid #e1e8f0;border-radius:18px;background:#fff;box-shadow:0 8px 25px #10243c08;transition:.2s;color:#17283b}
+.plans-overview-card:hover{transform:translateY(-3px);border-color:#bdd5f3;box-shadow:0 15px 30px #10243c10}
+.plans-overview-card h2{font-size:22px;margin:15px 0 9px}.plans-overview-card p{color:#64758a;font-size:13px;line-height:1.7}.plans-overview-card>span:last-child{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:15px;color:#2673e8;font-size:12px;font-weight:700}
+.service-pricing{padding:35px 0;border-top:1px solid #e8edf3}.service-pricing .section-heading p{color:#64758a}
+.legal-content{max-width:850px;margin:35px auto;display:grid;gap:14px}.legal-content section{padding:25px;border:1px solid #e2eaf2;border-radius:16px;background:#fff}.legal-content section>span{font-size:10px;color:#2673e8;letter-spacing:1px}.legal-content h2{font-size:20px;color:#1b2d42;margin:10px 0}.legal-content p{font-size:14px;line-height:1.8;color:#64758a}.legal-disclaimer{max-width:850px;margin:30px auto 55px;padding:18px;border-radius:12px;background:#f4f8fd;color:#728298;font-size:11px;line-height:1.7}
+@media(max-width:850px){.plans-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.plans-overview-grid{grid-template-columns:1fr}.portfolio-filters{gap:7px}.portfolio-filter{padding:9px 12px;font-size:11px}.legal-content section{padding:20px}}
