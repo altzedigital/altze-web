@@ -319,3 +319,5 @@ body h1,body h2,body h3,body h4,body .eyebrow,body .portfolio-wordmark{font-fami
 .brand-wordmark{display:block;width:96px;height:auto;object-fit:contain;transition:width .2s ease}
 
 .market-logo-image{display:block;width:132px;height:48px;object-fit:contain;flex:0 0 auto}.market-logo-amazon{max-width:100%;filter:none}
+
+.market-logo-walmart{width:142px;height:48px;object-fit:contain}
