@@ -311,3 +311,9 @@ h1,h2,h3,.page-intro h1,.hero h1,.section-heading h2,.split h2,.labs-banner h2,.
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:GRAD,opsz,ROND,wdth,wght@0..100,6..144,0..100,25..151,1..1000&display=swap');
 body,body p,body a,body button,body input,body textarea,body select,body label,body li,body small,body span,body strong,body b,body em,body th,body td,body summary,body blockquote{font-family:'Google Sans Flex',sans-serif;font-optical-sizing:auto}
 body h1,body h2,body h3,body h4,body .eyebrow,body .portfolio-wordmark{font-family:inherit}
+
+/* Header lockup: Altze A icon in a clean white square, wordmark to the right */
+.brand{display:flex;align-items:center;gap:11px;letter-spacing:0}
+.brand-mark.brand-mark-white{width:43px;height:43px;min-width:43px;border-radius:10px;background:#fff!important;border:1px solid #e7edf5;box-shadow:0 4px 12px rgba(16,36,60,.12),0 1px 3px rgba(16,36,60,.06);display:grid;place-items:center;overflow:hidden}
+.brand-mark.brand-mark-white img{display:block;width:34px;height:34px;object-fit:contain;filter:none}
+.brand-wordmark{display:block;width:119px;height:auto;object-fit:contain}
