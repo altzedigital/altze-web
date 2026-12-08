@@ -317,3 +317,5 @@ body h1,body h2,body h3,body h4,body .eyebrow,body .portfolio-wordmark{font-fami
 .brand-mark.brand-mark-white{width:43px;height:43px;min-width:43px;border-radius:10px;background:#fff!important;border:1px solid #e7edf5;box-shadow:0 4px 12px rgba(16,36,60,.12),0 1px 3px rgba(16,36,60,.06);display:grid;place-items:center;overflow:hidden}
 .brand-mark.brand-mark-white img{display:block;width:34px;height:34px;object-fit:contain;filter:none}
 .brand-wordmark{display:block;width:96px;height:auto;object-fit:contain;transition:width .2s ease}
+
+.market-logo-image{display:block;width:132px;height:48px;object-fit:contain;flex:0 0 auto}.market-logo-amazon{max-width:100%;filter:none}
