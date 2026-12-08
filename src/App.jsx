@@ -2,7 +2,7 @@ import React, {useState} from 'react';
 import {Routes, Route, NavLink, Link, useLocation} from 'react-router-dom';
 import {ArrowRight, Menu, X, ShoppingBag, Store, Megaphone, Workflow, BarChart3, Layers3, Sparkles, CheckCircle2, Mail, CalendarDays, Globe2, Zap, Target, TrendingUp, ChevronRight, ChevronUp, ChevronDown, ArrowUpRight, Play, Image as ImageIcon} from 'lucide-react';
 
-const email='contacto@altzedigital.com';\nconst formRecipient='altzedigital@gmail.com';
+const email='altzedigital@gmail.com';\nconst formRecipient='altzedigital@gmail.com';
 const calendarUrl='https://calendar.google.com/calendar/u/0/appointments/schedules/'; // Sustituir por el enlace de reservas de Altze
 const services=[
  {slug:'ecommerce',icon:ShoppingBag,title:'Ecommerce',desc:'Creamos, optimizamos y operamos tiendas online preparadas para vender.',items:['Diseño e implementación Shopify','Configuración de pagos y envíos','Catálogo, navegación y experiencia de compra','Mantenimiento y optimización de conversión']},
